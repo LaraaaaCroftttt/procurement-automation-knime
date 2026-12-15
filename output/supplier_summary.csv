@@ -1,0 +1,9 @@
+"Supplier","Count*(OrderID)","Sum(Quantity)","Sum(TotalSpendEUR)","Sum(DefectiveUnits)"
+"Aster Semiconductor",40,19539,177303.27000000002,288
+"Atlas Components",39,20366,206166.33000000005,312
+"Helix Electronics",37,20408,135759.27999999997,350
+"Meridian Tech",41,20451,150815.14,325
+"Nova Circuits",38,20080,214005.73,305
+"Orion Parts",39,20728,262887.8600000001,377
+"Pioneer Electronics",30,14845,162855.95,212
+"Vertex Systems",36,20381,200431.62999999998,323

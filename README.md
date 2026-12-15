@@ -38,3 +38,17 @@ Import the exported KNIME workflow, configure input CSV paths to `data/raw/` and
 ## Limitations
 
 Validation rules are illustrative business assumptions. Duplicate rows in this dataset are exact copies; conflicting orders with the same ID would require a separate reconciliation process. This project is not connected to a live ERP or a production system.
+
+## Exception Reporting
+
+The workflow separates invalid purchasing records and
+retains them for investigation and corrective action.
+
+![Rejected Orders](screenshots/rejected-orders.png)
+
+## Automated Supplier Summary
+
+Validated purchase orders are aggregated by supplier
+to generate management-ready procurement reports.
+
+![Supplier Summary](screenshots/supplier-summary.png)

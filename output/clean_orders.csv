@@ -1,0 +1,301 @@
+"OrderID","SupplierID","Supplier","Country","Category","OrderDate","PlannedDeliveryDate","ActualDeliveryDate","Quantity","UnitPriceEUR","DefectiveUnits","ValidationStatus","TotalSpendEUR"
+"PO0001","S02","Nova Circuits","Poland","Microcontroller","2025-05-21","2025-06-04","2025-06-04",742,13.4,14,"Valid",9942.800000000001
+"PO0002","S07","Aster Semiconductor","Japan","Microcontroller","2025-01-16","2025-01-25","2025-02-03",666,10.72,4,"Valid",7139.52
+"PO0003","S07","Aster Semiconductor","Japan","Connector","2025-08-18","2025-09-12","2025-09-12",827,2.62,20,"Valid",2166.7400000000002
+"PO0004","S06","Meridian Tech","Spain","Sensor","2025-03-21","2025-04-03","2025-04-01",154,7.2,0,"Valid",1108.8
+"PO0005","S06","Meridian Tech","Spain","Resistor","2025-05-16","2025-06-17","2025-06-25",599,0.13,19,"Valid",77.87
+"PO0006","S02","Nova Circuits","Poland","Resistor","2025-05-31","2025-07-03","2025-07-01",641,0.14,1,"Valid",89.74000000000001
+"PO0007","S04","Orion Parts","France","Sensor","2025-02-10","2025-03-16","2025-03-16",439,7.65,9,"Valid",3358.3500000000004
+"PO0008","S06","Meridian Tech","Spain","Connector","2025-07-09","2025-07-27","2025-07-25",768,2.71,17,"Valid",2081.2799999999997
+"PO0009","S03","Helix Electronics","Czechia","Resistor","2025-05-06","2025-05-18","2025-05-16",997,0.16,19,"Valid",159.52
+"PO0010","S06","Meridian Tech","Spain","Microcontroller","2025-04-28","2025-05-31","2025-06-06",460,11.63,3,"Valid",5349.8
+"PO0011","S06","Meridian Tech","Spain","Connector","2025-12-02","2025-12-24","2025-12-21",196,2.23,1,"Valid",437.08
+"PO0012","S05","Vertex Systems","Italy","Power Module","2025-10-27","2025-11-16","2025-11-13",420,32.05,14,"Valid",13460.999999999998
+"PO0013","S08","Pioneer Electronics","South Korea","Microcontroller","2025-01-25","2025-02-28","2025-03-11",213,13.6,3,"Valid",2896.7999999999997
+"PO0014","S02","Nova Circuits","Poland","Capacitor","2025-07-15","2025-08-10","2025-08-06",307,0.51,9,"Valid",156.57
+"PO0015","S01","Atlas Components","Germany","Power Module","2025-02-28","2025-03-28","2025-03-26",837,36.48,3,"Valid",30533.76
+"PO0016","S07","Aster Semiconductor","Japan","Connector","2025-08-21","2025-08-28","2025-08-26",562,2.59,9,"Valid",1455.58
+"PO0017","S02","Nova Circuits","Poland","Power Module","2025-06-02","2025-07-05","2025-07-01",253,31.35,6,"Valid",7931.55
+"PO0018","S01","Atlas Components","Germany","Resistor","2025-06-15","2025-07-07","2025-07-13",949,0.17,26,"Valid",161.33
+"PO0019","S04","Orion Parts","France","Microcontroller","2025-05-04","2025-06-08","2025-06-08",137,13.37,3,"Valid",1831.6899999999998
+"PO0020","S03","Helix Electronics","Czechia","Connector","2025-12-04","2025-12-26","2025-12-25",321,2.42,6,"Valid",776.8199999999999
+"PO0021","S04","Orion Parts","France","Resistor","2025-12-20","2026-01-02","2025-12-30",737,0.16,11,"Valid",117.92
+"PO0022","S08","Pioneer Electronics","South Korea","Microcontroller","2025-05-07","2025-05-21","2025-05-22",652,12.7,13,"Valid",8280.4
+"PO0023","S01","Atlas Components","Germany","Microcontroller","2025-12-29","2026-01-25","2026-01-27",977,10.74,11,"Valid",10492.98
+"PO0024","S04","Orion Parts","France","Sensor","2025-12-09","2025-12-31","2025-12-30",790,9.27,15,"Valid",7323.299999999999
+"PO0025","S08","Pioneer Electronics","South Korea","Connector","2025-08-31","2025-10-02","2025-10-02",149,2.51,1,"Valid",373.98999999999995
+"PO0026","S07","Aster Semiconductor","Japan","Capacitor","2025-01-28","2025-02-25","2025-02-25",112,0.44,1,"Valid",49.28
+"PO0027","S02","Nova Circuits","Poland","Connector","2025-04-09","2025-04-22","2025-04-21",482,2.17,7,"Valid",1045.94
+"PO0028","S02","Nova Circuits","Poland","Capacitor","2025-10-09","2025-10-19","2025-10-28",906,0.38,2,"Valid",344.28000000000003
+"PO0029","S04","Orion Parts","France","Connector","2025-07-28","2025-08-19","2025-08-16",974,2.08,12,"Valid",2025.92
+"PO0030","S07","Aster Semiconductor","Japan","Sensor","2025-08-21","2025-09-06","2025-09-02",727,8.74,3,"Valid",6353.9800000000005
+"PO0031","S05","Vertex Systems","Italy","Connector","2025-01-30","2025-02-24","2025-02-24",815,2.27,1,"Valid",1850.05
+"PO0032","S08","Pioneer Electronics","South Korea","Resistor","2025-09-29","2025-10-11","2025-10-20",132,0.17,0,"Valid",22.44
+"PO0033","S02","Nova Circuits","Poland","Power Module","2025-05-01","2025-05-20","2025-05-30",302,35.83,0,"Valid",10820.66
+"PO0034","S02","Nova Circuits","Poland","Capacitor","2025-12-03","2025-12-28","2025-12-26",317,0.41,7,"Valid",129.97
+"PO0035","S04","Orion Parts","France","Sensor","2025-07-22","2025-08-02","2025-07-31",518,7.75,13,"Valid",4014.5
+"PO0036","S02","Nova Circuits","Poland","Microcontroller","2025-08-23","2025-09-18","2025-09-18",125,12.64,2,"Valid",1580
+"PO0037","S03","Helix Electronics","Czechia","Sensor","2025-02-05","2025-03-12","2025-03-10",211,8.05,4,"Valid",1698.5500000000002
+"PO0038","S05","Vertex Systems","Italy","Resistor","2025-12-01","2025-12-24","2026-01-07",617,0.14,14,"Valid",86.38000000000001
+"PO0039","S03","Helix Electronics","Czechia","Sensor","2025-03-01","2025-04-05","2025-04-14",209,7.64,4,"Valid",1596.76
+"PO0040","S06","Meridian Tech","Spain","Connector","2025-12-18","2026-01-14","2026-01-10",550,2.22,17,"Valid",1221
+"PO0041","S01","Atlas Components","Germany","Microcontroller","2025-11-21","2025-12-11","2025-12-11",53,11.88,0,"Valid",629.64
+"PO0042","S05","Vertex Systems","Italy","Connector","2025-08-15","2025-09-08","2025-09-04",59,2.12,1,"Valid",125.08000000000001
+"PO0043","S03","Helix Electronics","Czechia","Resistor","2025-01-19","2025-02-21","2025-02-17",201,0.15,0,"Valid",30.15
+"PO0044","S06","Meridian Tech","Spain","Microcontroller","2025-07-03","2025-07-16","2025-07-16",412,13.55,12,"Valid",5582.6
+"PO0045","S07","Aster Semiconductor","Japan","Resistor","2025-03-21","2025-04-04","2025-04-03",952,0.15,5,"Valid",142.79999999999998
+"PO0046","S06","Meridian Tech","Spain","Capacitor","2025-12-09","2026-01-12","2026-01-11",323,0.4,7,"Valid",129.20000000000002
+"PO0047","S07","Aster Semiconductor","Japan","Microcontroller","2025-08-29","2025-09-12","2025-09-20",408,11.77,11,"Valid",4802.16
+"PO0048","S04","Orion Parts","France","Connector","2025-01-13","2025-02-10","2025-02-08",335,2.66,11,"Valid",891.1
+"PO0049","S05","Vertex Systems","Italy","Sensor","2025-11-25","2025-12-18","2025-12-14",389,9.28,1,"Valid",3609.9199999999996
+"PO0050","S05","Vertex Systems","Italy","Connector","2025-10-25","2025-11-09","2025-11-19",494,2.29,13,"Valid",1131.26
+"PO0051","S07","Aster Semiconductor","Japan","Resistor","2025-09-19","2025-09-29","2025-09-25",244,0.14,6,"Valid",34.160000000000004
+"PO0052","S01","Atlas Components","Germany","Resistor","2025-10-03","2025-10-31","2025-10-30",422,0.15,14,"Valid",63.3
+"PO0053","S06","Meridian Tech","Spain","Resistor","2025-06-10","2025-07-08","2025-07-06",569,0.14,8,"Valid",79.66000000000001
+"PO0054","S07","Aster Semiconductor","Japan","Power Module","2025-06-01","2025-06-25","2025-07-02",730,39.62,17,"Valid",28922.6
+"PO0055","S03","Helix Electronics","Czechia","Resistor","2025-10-19","2025-11-04","2025-11-04",361,0.14,5,"Valid",50.540000000000006
+"PO0056","S06","Meridian Tech","Spain","Capacitor","2025-08-15","2025-09-05","2025-09-01",534,0.49,17,"Valid",261.65999999999997
+"PO0057","S03","Helix Electronics","Czechia","Power Module","2025-02-13","2025-03-01","2025-02-25",393,30.73,13,"Valid",12076.89
+"PO0058","S04","Orion Parts","France","Power Module","2025-06-08","2025-06-22","2025-06-21",75,30.24,2,"Valid",2268
+"PO0059","S02","Nova Circuits","Poland","Capacitor","2025-08-01","2025-09-05","2025-09-04",785,0.48,13,"Valid",376.8
+"PO0060","S04","Orion Parts","France","Connector","2025-12-02","2025-12-31","2026-01-13",931,2.59,3,"Valid",2411.29
+"PO0061","S07","Aster Semiconductor","Japan","Connector","2025-04-01","2025-05-03","2025-04-29",525,2.08,4,"Valid",1092
+"PO0062","S02","Nova Circuits","Poland","Capacitor","2025-03-10","2025-04-11","2025-04-07",622,0.46,20,"Valid",286.12
+"PO0063","S08","Pioneer Electronics","South Korea","Resistor","2025-09-16","2025-10-06","2025-10-02",506,0.17,13,"Valid",86.02000000000001
+"PO0064","S08","Pioneer Electronics","South Korea","Capacitor","2025-05-13","2025-06-13","2025-06-11",834,0.49,14,"Valid",408.65999999999997
+"PO0065","S04","Orion Parts","France","Sensor","2025-08-14","2025-08-23","2025-08-22",328,7.8,10,"Valid",2558.4
+"PO0066","S02","Nova Circuits","Poland","Connector","2025-03-19","2025-04-02","2025-04-01",773,2.19,11,"Valid",1692.87
+"PO0067","S06","Meridian Tech","Spain","Resistor","2025-08-27","2025-09-16","2025-09-30",480,0.15,12,"Valid",72
+"PO0068","S01","Atlas Components","Germany","Resistor","2025-07-14","2025-08-05","2025-08-11",355,0.16,10,"Valid",56.800000000000004
+"PO0069","S07","Aster Semiconductor","Japan","Resistor","2025-10-07","2025-11-08","2025-11-07",549,0.14,8,"Valid",76.86000000000001
+"PO0070","S01","Atlas Components","Germany","Capacitor","2025-06-22","2025-07-20","2025-07-17",791,0.4,12,"Valid",316.40000000000003
+"PO0071","S03","Helix Electronics","Czechia","Resistor","2025-10-01","2025-10-08","2025-10-04",627,0.16,1,"Valid",100.32000000000001
+"PO0072","S07","Aster Semiconductor","Japan","Connector","2025-08-25","2025-09-06","2025-09-13",385,2.19,4,"Valid",843.15
+"PO0073","S07","Aster Semiconductor","Japan","Sensor","2025-08-04","2025-08-19","2025-08-16",69,8.81,0,"Valid",607.89
+"PO0074","S06","Meridian Tech","Spain","Connector","2025-11-29","2025-12-08","2025-12-08",822,2.06,7,"Valid",1693.32
+"PO0075","S01","Atlas Components","Germany","Resistor","2025-03-20","2025-04-03","2025-04-03",627,0.17,10,"Valid",106.59
+"PO0076","S05","Vertex Systems","Italy","Sensor","2025-03-27","2025-04-22","2025-04-22",846,8.99,28,"Valid",7605.54
+"PO0077","S02","Nova Circuits","Poland","Resistor","2025-01-14","2025-01-30","2025-01-27",456,0.17,3,"Valid",77.52000000000001
+"PO0078","S04","Orion Parts","France","Microcontroller","2025-12-23","2026-01-23","2026-01-19",874,11.08,30,"Valid",9683.92
+"PO0079","S01","Atlas Components","Germany","Sensor","2025-09-30","2025-10-20","2025-10-20",568,8.56,0,"Valid",4862.08
+"PO0080","S07","Aster Semiconductor","Japan","Capacitor","2025-02-24","2025-03-16","2025-03-13",774,0.4,4,"Valid",309.6
+"PO0081","S05","Vertex Systems","Italy","Resistor","2025-10-03","2025-11-03","2025-10-31",895,0.16,8,"Valid",143.20000000000002
+"PO0082","S04","Orion Parts","France","Microcontroller","2025-05-23","2025-06-27","2025-06-24",633,12.91,8,"Valid",8172.03
+"PO0083","S01","Atlas Components","Germany","Capacitor","2025-06-16","2025-06-28","2025-06-26",866,0.42,8,"Valid",363.71999999999997
+"PO0084","S05","Vertex Systems","Italy","Resistor","2025-01-06","2025-01-29","2025-01-29",297,0.16,5,"Valid",47.52
+"PO0085","S04","Orion Parts","France","Power Module","2025-09-01","2025-09-28","2025-09-25",861,29.93,8,"Valid",25769.73
+"PO0086","S07","Aster Semiconductor","Japan","Power Module","2025-05-05","2025-05-21","2025-05-19",534,35.56,6,"Valid",18989.04
+"PO0087","S06","Meridian Tech","Spain","Sensor","2025-12-26","2026-01-16","2026-01-14",286,7.27,1,"Valid",2079.22
+"PO0088","S02","Nova Circuits","Poland","Power Module","2025-10-02","2025-11-02","2025-11-01",271,37.51,2,"Valid",10165.21
+"PO0089","S05","Vertex Systems","Italy","Microcontroller","2025-04-10","2025-04-26","2025-04-29",359,10.68,6,"Valid",3834.12
+"PO0090","S05","Vertex Systems","Italy","Microcontroller","2025-01-28","2025-02-21","2025-02-20",703,13.88,12,"Valid",9757.640000000001
+"PO0091","S01","Atlas Components","Germany","Resistor","2025-05-26","2025-06-17","2025-06-15",238,0.17,2,"Valid",40.46
+"PO0092","S08","Pioneer Electronics","South Korea","Microcontroller","2025-02-03","2025-02-22","2025-02-18",694,13.2,3,"Valid",9160.8
+"PO0093","S05","Vertex Systems","Italy","Microcontroller","2025-05-08","2025-05-18","2025-05-15",670,12.86,14,"Valid",8616.199999999999
+"PO0094","S07","Aster Semiconductor","Japan","Capacitor","2025-08-15","2025-08-31","2025-08-28",362,0.46,0,"Valid",166.52
+"PO0095","S02","Nova Circuits","Poland","Connector","2025-11-17","2025-11-30","2025-11-30",210,2.21,4,"Valid",464.09999999999997
+"PO0096","S03","Helix Electronics","Czechia","Microcontroller","2025-07-29","2025-08-19","2025-08-16",348,10.75,3,"Valid",3741
+"PO0097","S05","Vertex Systems","Italy","Power Module","2025-08-21","2025-08-30","2025-08-28",856,38.06,17,"Valid",32579.36
+"PO0098","S04","Orion Parts","France","Capacitor","2025-02-28","2025-03-24","2025-03-23",980,0.42,4,"Valid",411.59999999999997
+"PO0099","S01","Atlas Components","Germany","Connector","2025-06-07","2025-07-03","2025-06-29",993,2.25,4,"Valid",2234.25
+"PO0100","S05","Vertex Systems","Italy","Power Module","2025-07-26","2025-08-10","2025-08-07",498,30.59,0,"Valid",15233.82
+"PO0101","S07","Aster Semiconductor","Japan","Power Module","2025-06-15","2025-07-11","2025-07-11",284,39.85,8,"Valid",11317.4
+"PO0102","S01","Atlas Components","Germany","Power Module","2025-05-18","2025-06-12","2025-06-25",229,34.69,5,"Valid",7944.009999999999
+"PO0103","S05","Vertex Systems","Italy","Connector","2025-10-27","2025-11-16","2025-11-13",143,2.38,2,"Valid",340.34
+"PO0104","S06","Meridian Tech","Spain","Power Module","2025-02-23","2025-03-29","2025-04-05",760,34.95,17,"Valid",26562.000000000004
+"PO0105","S07","Aster Semiconductor","Japan","Resistor","2025-01-19","2025-02-09","2025-02-14",381,0.13,10,"Valid",49.53
+"PO0106","S01","Atlas Components","Germany","Power Module","2025-10-05","2025-10-26","2025-10-25",580,33.55,15,"Valid",19459
+"PO0107","S08","Pioneer Electronics","South Korea","Microcontroller","2025-04-15","2025-04-30","2025-04-28",498,13.93,8,"Valid",6937.139999999999
+"PO0108","S01","Atlas Components","Germany","Power Module","2025-11-08","2025-12-10","2025-12-09",368,35.53,7,"Valid",13075.04
+"PO0109","S02","Nova Circuits","Poland","Connector","2025-02-28","2025-03-21","2025-03-20",560,2.71,5,"Valid",1517.6
+"PO0110","S05","Vertex Systems","Italy","Capacitor","2025-09-05","2025-09-27","2025-10-06",198,0.43,6,"Valid",85.14
+"PO0111","S03","Helix Electronics","Czechia","Microcontroller","2025-05-22","2025-06-22","2025-06-19",398,14.13,7,"Valid",5623.740000000001
+"PO0112","S01","Atlas Components","Germany","Sensor","2025-06-02","2025-07-05","2025-07-02",936,7.34,17,"Valid",6870.24
+"PO0113","S06","Meridian Tech","Spain","Sensor","2025-10-10","2025-11-10","2025-11-07",379,9.11,13,"Valid",3452.6899999999996
+"PO0114","S04","Orion Parts","France","Resistor","2025-07-16","2025-07-30","2025-07-27",94,0.14,1,"Valid",13.160000000000002
+"PO0115","S07","Aster Semiconductor","Japan","Capacitor","2025-12-06","2026-01-07","2026-01-06",557,0.51,2,"Valid",284.07
+"PO0116","S06","Meridian Tech","Spain","Microcontroller","2025-08-14","2025-08-24","2025-08-21",65,13.33,0,"Valid",866.45
+"PO0117","S03","Helix Electronics","Czechia","Microcontroller","2025-08-29","2025-09-30","2025-09-28",688,13.22,15,"Valid",9095.36
+"PO0118","S06","Meridian Tech","Spain","Power Module","2025-10-01","2025-10-20","2025-10-17",943,35.43,20,"Valid",33410.49
+"PO0119","S04","Orion Parts","France","Power Module","2025-12-17","2026-01-02","2026-01-02",494,40.02,13,"Valid",19769.88
+"PO0120","S02","Nova Circuits","Poland","Capacitor","2025-03-27","2025-04-25","2025-04-25",97,0.43,0,"Valid",41.71
+"PO0121","S06","Meridian Tech","Spain","Sensor","2025-08-09","2025-08-20","2025-08-17",629,8.65,3,"Valid",5440.85
+"PO0122","S03","Helix Electronics","Czechia","Microcontroller","2025-11-09","2025-12-13","2025-12-12",559,14.05,2,"Valid",7853.950000000001
+"PO0123","S08","Pioneer Electronics","South Korea","Power Module","2025-05-11","2025-06-01","2025-06-01",970,38.2,30,"Valid",37054
+"PO0124","S03","Helix Electronics","Czechia","Microcontroller","2025-08-15","2025-09-02","2025-08-31",704,14.23,17,"Valid",10017.92
+"PO0125","S08","Pioneer Electronics","South Korea","Sensor","2025-04-12","2025-05-01","2025-05-01",292,7.91,3,"Valid",2309.7200000000003
+"PO0126","S05","Vertex Systems","Italy","Power Module","2025-06-01","2025-06-08","2025-06-05",331,29.84,10,"Valid",9877.039999999999
+"PO0127","S01","Atlas Components","Germany","Resistor","2025-09-12","2025-10-15","2025-10-13",844,0.16,17,"Valid",135.04
+"PO0128","S06","Meridian Tech","Spain","Connector","2025-11-22","2025-12-05","2025-12-04",693,2.11,15,"Valid",1462.23
+"PO0129","S01","Atlas Components","Germany","Sensor","2025-08-14","2025-08-22","2025-08-21",142,9.21,1,"Valid",1307.8200000000002
+"PO0130","S07","Aster Semiconductor","Japan","Connector","2025-04-13","2025-04-24","2025-04-22",593,2.4,5,"Valid",1423.2
+"PO0131","S03","Helix Electronics","Czechia","Sensor","2025-09-04","2025-10-06","2025-10-04",873,7.25,29,"Valid",6329.25
+"PO0132","S03","Helix Electronics","Czechia","Connector","2025-12-13","2026-01-12","2026-01-09",916,2.62,11,"Valid",2399.92
+"PO0133","S07","Aster Semiconductor","Japan","Microcontroller","2025-05-16","2025-06-09","2025-06-15",738,13.43,6,"Valid",9911.34
+"PO0134","S07","Aster Semiconductor","Japan","Power Module","2025-07-10","2025-07-20","2025-07-17",75,36.26,2,"Valid",2719.5
+"PO0135","S06","Meridian Tech","Spain","Resistor","2025-04-24","2025-05-21","2025-06-04",525,0.17,5,"Valid",89.25
+"PO0136","S07","Aster Semiconductor","Japan","Microcontroller","2025-03-13","2025-03-21","2025-03-19",554,11.06,4,"Valid",6127.240000000001
+"PO0137","S03","Helix Electronics","Czechia","Capacitor","2025-08-21","2025-09-08","2025-09-04",479,0.46,12,"Valid",220.34
+"PO0138","S07","Aster Semiconductor","Japan","Power Module","2025-02-20","2025-03-25","2025-03-22",336,30.09,4,"Valid",10110.24
+"PO0139","S08","Pioneer Electronics","South Korea","Capacitor","2025-05-01","2025-06-04","2025-06-02",607,0.5,13,"Valid",303.5
+"PO0140","S01","Atlas Components","Germany","Capacitor","2025-05-22","2025-06-04","2025-06-01",143,0.47,3,"Valid",67.21
+"PO0141","S01","Atlas Components","Germany","Microcontroller","2025-06-20","2025-07-04","2025-06-30",260,10.88,6,"Valid",2828.8
+"PO0142","S04","Orion Parts","France","Resistor","2025-04-21","2025-05-24","2025-05-22",842,0.13,26,"Valid",109.46000000000001
+"PO0143","S01","Atlas Components","Germany","Sensor","2025-03-16","2025-03-27","2025-03-26",162,8.6,0,"Valid",1393.2
+"PO0144","S01","Atlas Components","Germany","Sensor","2025-05-02","2025-05-27","2025-05-26",321,7.1,8,"Valid",2279.1
+"PO0145","S02","Nova Circuits","Poland","Power Module","2025-02-02","2025-02-24","2025-02-22",575,35.98,9,"Valid",20688.5
+"PO0146","S04","Orion Parts","France","Resistor","2025-01-23","2025-02-22","2025-02-18",358,0.15,12,"Valid",53.699999999999996
+"PO0147","S01","Atlas Components","Germany","Capacitor","2025-07-25","2025-08-14","2025-08-11",779,0.51,2,"Valid",397.29
+"PO0148","S02","Nova Circuits","Poland","Sensor","2025-11-08","2025-11-19","2025-11-24",689,8.53,13,"Valid",5877.169999999999
+"PO0149","S06","Meridian Tech","Spain","Capacitor","2025-11-02","2025-11-25","2025-11-21",669,0.44,18,"Valid",294.36
+"PO0150","S02","Nova Circuits","Poland","Power Module","2025-11-30","2026-01-04","2026-01-03",490,34.49,3,"Valid",16900.100000000002
+"PO0151","S06","Meridian Tech","Spain","Capacitor","2025-07-24","2025-08-13","2025-08-11",487,0.42,4,"Valid",204.54
+"PO0152","S03","Helix Electronics","Czechia","Power Module","2025-08-31","2025-09-09","2025-09-11",145,34.28,3,"Valid",4970.6
+"PO0153","S06","Meridian Tech","Spain","Connector","2025-10-12","2025-10-20","2025-10-16",625,2.28,2,"Valid",1424.9999999999998
+"PO0154","S06","Meridian Tech","Spain","Power Module","2025-08-05","2025-09-08","2025-09-08",344,36.05,4,"Valid",12401.199999999999
+"PO0155","S04","Orion Parts","France","Connector","2025-12-03","2025-12-25","2025-12-25",408,2.65,5,"Valid",1081.2
+"PO0156","S05","Vertex Systems","Italy","Resistor","2025-04-26","2025-05-28","2025-05-24",835,0.16,17,"Valid",133.6
+"PO0157","S01","Atlas Components","Germany","Resistor","2025-12-03","2026-01-05","2026-01-05",234,0.14,6,"Valid",32.760000000000005
+"PO0158","S06","Meridian Tech","Spain","Sensor","2025-01-04","2025-01-16","2025-01-12",723,7.96,3,"Valid",5755.08
+"PO0159","S01","Atlas Components","Germany","Microcontroller","2025-09-29","2025-10-12","2025-10-09",399,11.22,4,"Valid",4476.780000000001
+"PO0160","S06","Meridian Tech","Spain","Resistor","2025-11-02","2025-11-11","2025-11-10",211,0.16,0,"Valid",33.76
+"PO0161","S02","Nova Circuits","Poland","Sensor","2025-08-15","2025-09-12","2025-09-08",502,7.99,3,"Valid",4010.98
+"PO0162","S02","Nova Circuits","Poland","Sensor","2025-08-09","2025-08-19","2025-08-15",548,8.27,5,"Valid",4531.96
+"PO0163","S04","Orion Parts","France","Capacitor","2025-11-03","2025-11-11","2025-11-16",266,0.49,7,"Valid",130.34
+"PO0164","S05","Vertex Systems","Italy","Sensor","2025-03-03","2025-03-10","2025-03-07",229,7.29,4,"Valid",1669.41
+"PO0165","S04","Orion Parts","France","Resistor","2025-10-14","2025-11-16","2025-11-14",123,0.15,3,"Valid",18.45
+"PO0166","S07","Aster Semiconductor","Japan","Microcontroller","2025-08-24","2025-09-02","2025-08-29",489,12.78,12,"Valid",6249.42
+"PO0167","S07","Aster Semiconductor","Japan","Sensor","2025-02-28","2025-03-19","2025-03-25",225,8.94,4,"Valid",2011.5
+"PO0168","S06","Meridian Tech","Spain","Microcontroller","2025-08-12","2025-09-15","2025-09-22",653,12.13,1,"Valid",7920.89
+"PO0169","S05","Vertex Systems","Italy","Power Module","2025-06-23","2025-07-07","2025-07-06",128,35.11,0,"Valid",4494.08
+"PO0170","S04","Orion Parts","France","Sensor","2025-06-29","2025-07-29","2025-07-28",291,7.22,2,"Valid",2101.02
+"PO0171","S03","Helix Electronics","Czechia","Resistor","2025-03-20","2025-04-20","2025-04-20",231,0.17,5,"Valid",39.27
+"PO0172","S08","Pioneer Electronics","South Korea","Resistor","2025-10-24","2025-11-14","2025-11-10",708,0.16,15,"Valid",113.28
+"PO0173","S06","Meridian Tech","Spain","Connector","2025-08-14","2025-08-23","2025-08-21",865,2.24,1,"Valid",1937.6000000000001
+"PO0174","S02","Nova Circuits","Poland","Sensor","2025-08-25","2025-09-15","2025-09-21",901,7.68,20,"Valid",6919.679999999999
+"PO0175","S02","Nova Circuits","Poland","Resistor","2025-11-01","2025-11-24","2025-11-20",617,0.17,15,"Valid",104.89
+"PO0176","S01","Atlas Components","Germany","Capacitor","2025-10-20","2025-11-16","2025-11-12",537,0.45,18,"Valid",241.65
+"PO0177","S08","Pioneer Electronics","South Korea","Microcontroller","2025-06-25","2025-07-24","2025-08-04",226,10.77,5,"Valid",2434.02
+"PO0178","S08","Pioneer Electronics","South Korea","Resistor","2025-09-25","2025-10-21","2025-10-19",989,0.14,14,"Valid",138.46
+"PO0179","S06","Meridian Tech","Spain","Power Module","2025-11-03","2025-11-11","2025-11-09",117,33.21,2,"Valid",3885.57
+"PO0180","S07","Aster Semiconductor","Japan","Sensor","2025-05-10","2025-06-09","2025-06-05",944,7.34,2,"Valid",6928.96
+"PO0181","S03","Helix Electronics","Czechia","Sensor","2025-06-08","2025-07-05","2025-07-02",182,8.43,5,"Valid",1534.26
+"PO0182","S05","Vertex Systems","Italy","Resistor","2025-07-12","2025-08-08","2025-08-07",736,0.16,24,"Valid",117.76
+"PO0183","S02","Nova Circuits","Poland","Power Module","2025-12-10","2025-12-30","2025-12-30",421,32.99,14,"Valid",13888.79
+"PO0184","S06","Meridian Tech","Spain","Capacitor","2025-04-09","2025-04-23","2025-04-22",129,0.42,3,"Valid",54.18
+"PO0185","S01","Atlas Components","Germany","Power Module","2025-06-22","2025-07-27","2025-07-26",661,33.71,3,"Valid",22282.31
+"PO0186","S03","Helix Electronics","Czechia","Power Module","2025-08-13","2025-08-21","2025-08-20",504,36.16,13,"Valid",18224.64
+"PO0187","S08","Pioneer Electronics","South Korea","Connector","2025-10-01","2025-10-15","2025-10-12",975,2.64,12,"Valid",2574
+"PO0188","S08","Pioneer Electronics","South Korea","Capacitor","2025-05-25","2025-06-25","2025-06-21",478,0.51,13,"Valid",243.78
+"PO0189","S03","Helix Electronics","Czechia","Sensor","2025-01-27","2025-02-23","2025-02-21",617,9.27,15,"Valid",5719.59
+"PO0190","S02","Nova Circuits","Poland","Sensor","2025-02-12","2025-03-15","2025-03-23",977,8.23,28,"Valid",8040.71
+"PO0191","S02","Nova Circuits","Poland","Connector","2025-08-19","2025-09-23","2025-09-23",474,2.08,8,"Valid",985.9200000000001
+"PO0192","S04","Orion Parts","France","Capacitor","2025-02-11","2025-03-01","2025-02-27",151,0.5,3,"Valid",75.5
+"PO0193","S03","Helix Electronics","Czechia","Connector","2025-01-20","2025-02-05","2025-02-02",762,2.64,20,"Valid",2011.68
+"PO0194","S08","Pioneer Electronics","South Korea","Capacitor","2025-11-12","2025-11-19","2025-11-19",312,0.41,1,"Valid",127.91999999999999
+"PO0195","S07","Aster Semiconductor","Japan","Microcontroller","2025-05-28","2025-06-11","2025-06-11",294,12.2,8,"Valid",3586.7999999999997
+"PO0196","S08","Pioneer Electronics","South Korea","Microcontroller","2025-02-26","2025-03-31","2025-03-27",598,10.69,10,"Valid",6392.62
+"PO0197","S04","Orion Parts","France","Power Module","2025-03-15","2025-03-31","2025-03-27",411,32.28,5,"Valid",13267.08
+"PO0198","S02","Nova Circuits","Poland","Resistor","2025-07-04","2025-07-13","2025-07-09",569,0.16,10,"Valid",91.04
+"PO0199","S01","Atlas Components","Germany","Capacitor","2025-08-29","2025-09-06","2025-09-04",309,0.48,3,"Valid",148.32
+"PO0200","S02","Nova Circuits","Poland","Sensor","2025-05-04","2025-06-03","2025-06-03",840,8.4,22,"Valid",7056
+"PO0201","S03","Helix Electronics","Czechia","Microcontroller","2025-06-30","2025-07-24","2025-07-23",900,13.55,14,"Valid",12195
+"PO0202","S08","Pioneer Electronics","South Korea","Power Module","2025-04-04","2025-05-06","2025-05-18",844,39.66,1,"Valid",33473.03999999999
+"PO0203","S04","Orion Parts","France","Microcontroller","2025-04-13","2025-05-18","2025-05-23",577,12.12,16,"Valid",6993.24
+"PO0204","S08","Pioneer Electronics","South Korea","Sensor","2025-01-19","2025-02-19","2025-02-17",415,9.09,0,"Valid",3772.35
+"PO0205","S06","Meridian Tech","Spain","Sensor","2025-03-05","2025-04-06","2025-04-03",811,8.05,27,"Valid",6528.55
+"PO0206","S06","Meridian Tech","Spain","Connector","2025-09-12","2025-10-11","2025-10-07",323,2.62,8,"Valid",846.26
+"PO0207","S02","Nova Circuits","Poland","Capacitor","2025-11-05","2025-12-08","2025-12-13",378,0.4,4,"Valid",151.20000000000002
+"PO0208","S05","Vertex Systems","Italy","Sensor","2025-08-17","2025-09-12","2025-09-11",756,8.06,11,"Valid",6093.360000000001
+"PO0209","S06","Meridian Tech","Spain","Resistor","2025-08-11","2025-08-26","2025-08-26",126,0.16,1,"Valid",20.16
+"PO0210","S03","Helix Electronics","Czechia","Microcontroller","2025-03-15","2025-04-18","2025-04-15",85,11.1,0,"Valid",943.5
+"PO0211","S06","Meridian Tech","Spain","Sensor","2025-07-16","2025-08-10","2025-08-13",745,8.08,9,"Valid",6019.6
+"PO0212","S08","Pioneer Electronics","South Korea","Microcontroller","2025-10-21","2025-11-01","2025-10-29",371,13.06,3,"Valid",4845.26
+"PO0213","S02","Nova Circuits","Poland","Microcontroller","2025-04-06","2025-04-28","2025-04-24",170,11.61,1,"Valid",1973.6999999999998
+"PO0214","S08","Pioneer Electronics","South Korea","Connector","2025-11-10","2025-11-26","2025-11-23",254,2.13,7,"Valid",541.02
+"PO0215","S08","Pioneer Electronics","South Korea","Connector","2025-08-16","2025-08-25","2025-08-23",733,2.29,1,"Valid",1678.57
+"PO0216","S05","Vertex Systems","Italy","Sensor","2025-03-22","2025-04-20","2025-04-19",862,7.86,6,"Valid",6775.320000000001
+"PO0217","S04","Orion Parts","France","Connector","2025-05-02","2025-06-03","2025-06-01",617,2.45,10,"Valid",1511.65
+"PO0218","S03","Helix Electronics","Czechia","Resistor","2025-02-14","2025-02-23","2025-02-20",588,0.15,8,"Valid",88.2
+"PO0219","S02","Nova Circuits","Poland","Connector","2025-06-12","2025-07-09","2025-07-17",746,2.41,3,"Valid",1797.8600000000001
+"PO0220","S03","Helix Electronics","Czechia","Connector","2025-08-10","2025-09-02","2025-09-02",901,2.13,4,"Valid",1919.1299999999999
+"PO0221","S03","Helix Electronics","Czechia","Connector","2025-06-15","2025-07-14","2025-07-10",966,2.24,2,"Valid",2163.84
+"PO0222","S04","Orion Parts","France","Power Module","2025-10-10","2025-10-25","2025-10-23",679,35.35,11,"Valid",24002.65
+"PO0223","S03","Helix Electronics","Czechia","Resistor","2025-10-25","2025-11-05","2025-11-01",787,0.17,9,"Valid",133.79000000000002
+"PO0224","S01","Atlas Components","Germany","Microcontroller","2025-02-11","2025-02-19","2025-02-15",321,13.07,8,"Valid",4195.47
+"PO0225","S07","Aster Semiconductor","Japan","Resistor","2025-11-24","2025-12-01","2025-11-27",346,0.16,3,"Valid",55.36
+"PO0226","S04","Orion Parts","France","Power Module","2025-07-27","2025-08-12","2025-08-12",211,34.37,3,"Valid",7252.07
+"PO0227","S04","Orion Parts","France","Sensor","2025-11-07","2025-11-18","2025-11-16",801,9.4,9,"Valid",7529.400000000001
+"PO0228","S07","Aster Semiconductor","Japan","Connector","2025-07-09","2025-08-01","2025-07-30",297,2.38,2,"Valid",706.86
+"PO0229","S04","Orion Parts","France","Connector","2025-02-19","2025-02-27","2025-02-24",934,2.48,8,"Valid",2316.32
+"PO0230","S03","Helix Electronics","Czechia","Sensor","2025-10-23","2025-11-22","2025-11-21",560,9.42,9,"Valid",5275.2
+"PO0231","S05","Vertex Systems","Italy","Capacitor","2025-01-12","2025-01-21","2025-01-17",518,0.51,3,"Valid",264.18
+"PO0232","S06","Meridian Tech","Spain","Microcontroller","2025-01-26","2025-02-11","2025-02-08",342,12.64,10,"Valid",4322.88
+"PO0233","S07","Aster Semiconductor","Japan","Connector","2025-05-16","2025-06-15","2025-06-12",424,2.07,0,"Valid",877.68
+"PO0234","S04","Orion Parts","France","Sensor","2025-10-11","2025-10-27","2025-11-05",511,8.85,5,"Valid",4522.349999999999
+"PO0235","S02","Nova Circuits","Poland","Connector","2025-02-19","2025-03-10","2025-03-08",621,2.72,16,"Valid",1689.1200000000001
+"PO0236","S04","Orion Parts","France","Resistor","2025-09-18","2025-10-07","2025-10-07",89,0.13,1,"Valid",11.57
+"PO0237","S08","Pioneer Electronics","South Korea","Resistor","2025-08-22","2025-09-02","2025-08-29",193,0.14,4,"Valid",27.020000000000003
+"PO0238","S03","Helix Electronics","Czechia","Capacitor","2025-11-12","2025-12-12","2025-12-08",394,0.45,7,"Valid",177.3
+"PO0239","S08","Pioneer Electronics","South Korea","Power Module","2025-10-16","2025-11-01","2025-11-01",427,33.23,1,"Valid",14189.21
+"PO0240","S07","Aster Semiconductor","Japan","Resistor","2025-06-07","2025-07-09","2025-07-09",661,0.15,22,"Valid",99.14999999999999
+"PO0241","S04","Orion Parts","France","Power Module","2025-01-27","2025-02-21","2025-02-17",694,37.32,18,"Valid",25900.08
+"PO0242","S07","Aster Semiconductor","Japan","Connector","2025-12-15","2025-12-29","2026-01-10",162,2.18,2,"Valid",353.16
+"PO0243","S07","Aster Semiconductor","Japan","Connector","2025-07-31","2025-08-29","2025-09-07",843,2.48,13,"Valid",2090.64
+"PO0244","S01","Atlas Components","Germany","Power Module","2025-03-12","2025-04-04","2025-04-02",728,34.77,9,"Valid",25312.56
+"PO0245","S03","Helix Electronics","Czechia","Capacitor","2025-09-30","2025-10-17","2025-10-15",674,0.45,22,"Valid",303.3
+"PO0246","S05","Vertex Systems","Italy","Resistor","2025-06-02","2025-06-16","2025-06-14",839,0.14,6,"Valid",117.46000000000001
+"PO0247","S08","Pioneer Electronics","South Korea","Sensor","2025-09-03","2025-09-21","2025-09-19",344,7.27,8,"Valid",2500.8799999999997
+"PO0248","S07","Aster Semiconductor","Japan","Capacitor","2025-06-26","2025-07-27","2025-07-25",93,0.42,2,"Valid",39.059999999999995
+"PO0249","S06","Meridian Tech","Spain","Capacitor","2025-12-02","2025-12-17","2025-12-16",256,0.49,2,"Valid",125.44
+"PO0250","S05","Vertex Systems","Italy","Connector","2025-02-25","2025-03-23","2025-03-22",298,2.08,9,"Valid",619.84
+"PO0251","S04","Orion Parts","France","Power Module","2025-04-30","2025-05-08","2025-05-06",784,34.71,18,"Valid",27212.64
+"PO0252","S03","Helix Electronics","Czechia","Microcontroller","2025-10-09","2025-10-21","2025-10-18",538,13.06,14,"Valid",7026.280000000001
+"PO0253","S05","Vertex Systems","Italy","Sensor","2025-05-27","2025-06-23","2025-07-06",141,8.57,1,"Valid",1208.3700000000001
+"PO0254","S01","Atlas Components","Germany","Connector","2025-08-02","2025-09-06","2025-09-06",906,2.33,15,"Valid",2110.98
+"PO0255","S05","Vertex Systems","Italy","Microcontroller","2025-01-05","2025-01-21","2025-01-21",1000,14.31,9,"Valid",14310
+"PO0256","S08","Pioneer Electronics","South Korea","Connector","2025-09-16","2025-10-07","2025-10-07",388,2.16,6,"Valid",838.08
+"PO0257","S05","Vertex Systems","Italy","Power Module","2025-04-06","2025-04-13","2025-04-11",631,36.83,4,"Valid",23239.73
+"PO0258","S07","Aster Semiconductor","Japan","Capacitor","2025-09-21","2025-10-08","2025-10-19",147,0.41,0,"Valid",60.269999999999996
+"PO0259","S06","Meridian Tech","Spain","Connector","2025-01-04","2025-01-19","2025-01-16",821,2.23,9,"Valid",1830.83
+"PO0260","S01","Atlas Components","Germany","Sensor","2025-12-01","2025-12-19","2025-12-19",733,7.26,7,"Valid",5321.58
+"PO0261","S07","Aster Semiconductor","Japan","Power Module","2025-09-15","2025-10-20","2025-10-18",756,30.98,24,"Valid",23420.88
+"PO0262","S05","Vertex Systems","Italy","Sensor","2025-11-11","2025-11-25","2025-11-28",539,7.35,14,"Valid",3961.6499999999996
+"PO0263","S06","Meridian Tech","Spain","Capacitor","2025-12-26","2026-01-19","2026-01-15",871,0.47,6,"Valid",409.37
+"PO0264","S04","Orion Parts","France","Power Module","2025-11-02","2025-12-06","2025-12-02",507,35.3,6,"Valid",17897.1
+"PO0265","S02","Nova Circuits","Poland","Microcontroller","2025-10-08","2025-11-12","2025-11-08",599,11.19,6,"Valid",6702.8099999999995
+"PO0266","S08","Pioneer Electronics","South Korea","Microcontroller","2025-12-15","2025-12-28","2025-12-25",143,14,2,"Valid",2002
+"PO0267","S01","Atlas Components","Germany","Capacitor","2025-03-09","2025-04-01","2025-03-28",109,0.46,2,"Valid",50.14
+"PO0268","S05","Vertex Systems","Italy","Power Module","2025-01-12","2025-01-31","2025-02-01",813,32.04,2,"Valid",26048.52
+"PO0269","S07","Aster Semiconductor","Japan","Sensor","2025-12-25","2026-01-03","2026-01-03",965,7.14,31,"Valid",6890.099999999999
+"PO0270","S01","Atlas Components","Germany","Sensor","2025-07-29","2025-08-10","2025-08-07",433,9.41,5,"Valid",4074.53
+"PO0271","S07","Aster Semiconductor","Japan","Capacitor","2025-02-11","2025-03-11","2025-03-07",186,0.47,2,"Valid",87.42
+"PO0272","S03","Helix Electronics","Czechia","Resistor","2025-07-21","2025-08-13","2025-08-17",904,0.13,0,"Valid",117.52000000000001
+"PO0273","S05","Vertex Systems","Italy","Capacitor","2025-12-11","2026-01-10","2026-01-06",438,0.49,3,"Valid",214.62
+"PO0274","S06","Meridian Tech","Spain","Connector","2025-05-22","2025-06-04","2025-06-04",82,2.62,1,"Valid",214.84
+"PO0275","S01","Atlas Components","Germany","Connector","2025-04-16","2025-04-25","2025-04-25",507,2.47,12,"Valid",1252.2900000000002
+"PO0276","S01","Atlas Components","Germany","Connector","2025-01-23","2025-02-11","2025-02-07",272,2.58,7,"Valid",701.76
+"PO0277","S03","Helix Electronics","Czechia","Resistor","2025-05-29","2025-06-12","2025-06-08",376,0.15,10,"Valid",56.4
+"PO0278","S06","Meridian Tech","Spain","Connector","2025-06-04","2025-07-09","2025-07-20",583,2.2,6,"Valid",1282.6000000000001
+"PO0279","S01","Atlas Components","Germany","Resistor","2025-10-30","2025-12-04","2025-12-03",691,0.16,13,"Valid",110.56
+"PO0280","S01","Atlas Components","Germany","Sensor","2025-11-26","2025-12-24","2025-12-20",376,8.68,5,"Valid",3263.68
+"PO0281","S05","Vertex Systems","Italy","Capacitor","2025-04-05","2025-05-06","2025-05-05",919,0.41,27,"Valid",376.78999999999996
+"PO0282","S03","Helix Electronics","Czechia","Capacitor","2025-01-30","2025-02-23","2025-02-20",620,0.45,8,"Valid",279
+"PO0283","S05","Vertex Systems","Italy","Connector","2025-06-19","2025-07-16","2025-07-24",917,2.31,17,"Valid",2118.27
+"PO0284","S04","Orion Parts","France","Microcontroller","2025-05-18","2025-06-06","2025-06-02",90,13.9,0,"Valid",1251
+"PO0285","S04","Orion Parts","France","Capacitor","2025-04-17","2025-05-21","2025-05-19",980,0.38,32,"Valid",372.4
+"PO0286","S02","Nova Circuits","Poland","Power Module","2025-09-03","2025-09-17","2025-09-16",456,39.36,8,"Valid",17948.16
+"PO0287","S05","Vertex Systems","Italy","Capacitor","2025-08-27","2025-09-20","2025-09-18",317,0.43,9,"Valid",136.31
+"PO0288","S08","Pioneer Electronics","South Korea","Microcontroller","2025-08-29","2025-09-29","2025-09-28",429,11.8,0,"Valid",5062.200000000001
+"PO0289","S04","Orion Parts","France","Power Module","2025-03-16","2025-03-23","2025-03-19",643,37.31,6,"Valid",23990.33
+"PO0290","S04","Orion Parts","France","Sensor","2025-04-28","2025-05-17","2025-05-16",561,8.32,18,"Valid",4667.52
+"PO0291","S06","Meridian Tech","Spain","Sensor","2025-09-08","2025-10-08","2025-10-05",521,7.38,14,"Valid",3844.98
+"PO0292","S03","Helix Electronics","Czechia","Connector","2025-10-07","2025-10-29","2025-10-25",707,2.73,12,"Valid",1930.11
+"PO0293","S02","Nova Circuits","Poland","Power Module","2025-01-25","2025-02-25","2025-02-28",912,36.37,2,"Valid",33169.439999999995
+"PO0294","S03","Helix Electronics","Czechia","Microcontroller","2025-04-22","2025-05-15","2025-05-15",682,13.02,22,"Valid",8879.64
+"PO0295","S08","Pioneer Electronics","South Korea","Power Module","2025-09-07","2025-09-14","2025-09-23",471,29.87,8,"Valid",14068.77
+"PO0296","S05","Vertex Systems","Italy","Resistor","2025-05-27","2025-06-03","2025-05-31",875,0.17,5,"Valid",148.75
+"PO0297","S02","Nova Circuits","Poland","Resistor","2025-03-18","2025-04-01","2025-04-10",308,0.16,2,"Valid",49.28
+"PO0298","S07","Aster Semiconductor","Japan","Microcontroller","2025-07-11","2025-07-30","2025-07-29",763,11.47,18,"Valid",8751.61
+"PO0299","S02","Nova Circuits","Poland","Power Module","2025-11-29","2025-12-30","2026-01-06",438,33.71,7,"Valid",14764.98
+"PO0300","S01","Atlas Components","Germany","Power Module","2025-03-29","2025-04-07","2025-04-04",710,37.99,14,"Valid",26972.9
