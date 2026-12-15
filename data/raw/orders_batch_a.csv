@@ -1,0 +1,162 @@
+OrderID,SupplierID,Supplier,Country,Category,OrderDate,PlannedDeliveryDate,ActualDeliveryDate,Quantity,UnitPriceEUR,DefectiveUnits
+PO0001,S02,Nova Circuits,Poland,Microcontroller,2025-05-21,2025-06-04,2025-06-04,742,13.4,14
+PO0002,S07,Aster Semiconductor,Japan,Microcontroller,2025-01-16,2025-01-25,2025-02-03,666,10.72,4
+PO0003,S07,Aster Semiconductor,Japan,Connector,2025-08-18,2025-09-12,2025-09-12,827,2.62,20
+PO0004,S06,Meridian Tech,Spain,Sensor,2025-03-21,2025-04-03,2025-04-01,154,7.2,0
+PO0005,S06,Meridian Tech,Spain,Resistor,2025-05-16,2025-06-17,2025-06-25,599,0.13,19
+PO0006,S02,Nova Circuits,Poland,Resistor,2025-05-31,2025-07-03,2025-07-01,641,0.14,1
+PO0007,S04,Orion Parts,France,Sensor,2025-02-10,2025-03-16,2025-03-16,439,7.65,9
+PO0008,S06,Meridian Tech,Spain,Connector,2025-07-09,2025-07-27,2025-07-25,768,2.71,17
+PO0009,S03,Helix Electronics,Czechia,Resistor,2025-05-06,2025-05-18,2025-05-16,997,0.16,19
+PO0010,S06,Meridian Tech,Spain,Microcontroller,2025-04-28,2025-05-31,2025-06-06,460,11.63,3
+PO0011,S06,Meridian Tech,Spain,Connector,2025-12-02,2025-12-24,2025-12-21,196,2.23,1
+PO0012,S05,Vertex Systems,Italy,Power Module,2025-10-27,2025-11-16,2025-11-13,420,32.05,14
+PO0013,S08,Pioneer Electronics,South Korea,Microcontroller,2025-01-25,2025-02-28,2025-03-11,213,13.6,3
+PO0014,S02,Nova Circuits,Poland,Capacitor,2025-07-15,2025-08-10,2025-08-06,307,0.51,9
+PO0015,S01,Atlas Components,Germany,Power Module,2025-02-28,2025-03-28,2025-03-26,837,36.48,3
+PO0016,S07,Aster Semiconductor,Japan,Connector,2025-08-21,2025-08-28,2025-08-26,562,2.59,9
+PO0017,S02,Nova Circuits,Poland,Power Module,2025-06-02,2025-07-05,2025-07-01,253,31.35,6
+PO0018,S01,Atlas Components,Germany,Resistor,2025-06-15,2025-07-07,2025-07-13,949,0.17,26
+PO0019,S04,Orion Parts,France,Microcontroller,2025-05-04,2025-06-08,2025-06-08,137,13.37,3
+PO0020,S03,Helix Electronics,Czechia,Connector,2025-12-04,2025-12-26,2025-12-25,321,2.42,6
+PO0021,S04,Orion Parts,France,Resistor,2025-12-20,2026-01-02,2025-12-30,737,0.16,11
+PO0022,S08,Pioneer Electronics,South Korea,Microcontroller,2025-05-07,2025-05-21,2025-05-22,652,12.7,13
+PO0023,S01,Atlas Components,Germany,Microcontroller,2025-12-29,2026-01-25,2026-01-27,977,10.74,11
+PO0024,S04,Orion Parts,France,Sensor,2025-12-09,2025-12-31,2025-12-30,790,9.27,15
+PO0025,S08,Pioneer Electronics,South Korea,Connector,2025-08-31,2025-10-02,2025-10-02,149,2.51,1
+PO0026,S07,Aster Semiconductor,Japan,Capacitor,2025-01-28,2025-02-25,2025-02-25,112,0.44,1
+PO0027,S02,Nova Circuits,Poland,Connector,2025-04-09,2025-04-22,2025-04-21,482,2.17,7
+PO0028,S02,Nova Circuits,Poland,Capacitor,2025-10-09,2025-10-19,2025-10-28,906,0.38,2
+PO0029,S04,Orion Parts,France,Connector,2025-07-28,2025-08-19,2025-08-16,974,2.08,12
+PO0030,S07,Aster Semiconductor,Japan,Sensor,2025-08-21,2025-09-06,2025-09-02,727,8.74,3
+PO0031,S05,Vertex Systems,Italy,Connector,2025-01-30,2025-02-24,2025-02-24,815,2.27,1
+PO0032,S08,Pioneer Electronics,South Korea,Resistor,2025-09-29,2025-10-11,2025-10-20,132,0.17,0
+PO0033,S02,Nova Circuits,Poland,Power Module,2025-05-01,2025-05-20,2025-05-30,302,35.83,0
+PO0034,S02,Nova Circuits,Poland,Capacitor,2025-12-03,2025-12-28,2025-12-26,317,0.41,7
+PO0035,S04,Orion Parts,France,Sensor,2025-07-22,2025-08-02,2025-07-31,518,7.75,13
+PO0036,S02,Nova Circuits,Poland,Microcontroller,2025-08-23,2025-09-18,2025-09-18,125,12.64,2
+PO0037,S03,Helix Electronics,Czechia,Sensor,2025-02-05,2025-03-12,2025-03-10,211,8.05,4
+PO0038,S05,Vertex Systems,Italy,Resistor,2025-12-01,2025-12-24,2026-01-07,617,0.14,14
+PO0039,S03,Helix Electronics,Czechia,Sensor,2025-03-01,2025-04-05,2025-04-14,209,7.64,4
+PO0040,S06,Meridian Tech,Spain,Connector,2025-12-18,2026-01-14,2026-01-10,550,2.22,17
+PO0041,S01,Atlas Components,Germany,Microcontroller,2025-11-21,2025-12-11,2025-12-11,53,11.88,0
+PO0042,S05,Vertex Systems,Italy,Connector,2025-08-15,2025-09-08,2025-09-04,59,2.12,1
+PO0043,S03,Helix Electronics,Czechia,Resistor,2025-01-19,2025-02-21,2025-02-17,201,0.15,0
+PO0044,S06,Meridian Tech,Spain,Microcontroller,2025-07-03,2025-07-16,2025-07-16,412,13.55,12
+PO0045,S07,Aster Semiconductor,Japan,Resistor,2025-03-21,2025-04-04,2025-04-03,952,0.15,5
+PO0046,S06,Meridian Tech,Spain,Capacitor,2025-12-09,2026-01-12,2026-01-11,323,0.4,7
+PO0047,S07,Aster Semiconductor,Japan,Microcontroller,2025-08-29,2025-09-12,2025-09-20,408,11.77,11
+PO0048,S04,Orion Parts,France,Connector,2025-01-13,2025-02-10,2025-02-08,335,2.66,11
+PO0049,S05,Vertex Systems,Italy,Sensor,2025-11-25,2025-12-18,2025-12-14,389,9.28,1
+PO0050,S05,Vertex Systems,Italy,Connector,2025-10-25,2025-11-09,2025-11-19,494,2.29,13
+PO0051,S07,Aster Semiconductor,Japan,Resistor,2025-09-19,2025-09-29,2025-09-25,244,0.14,6
+PO0052,S01,Atlas Components,Germany,Resistor,2025-10-03,2025-10-31,2025-10-30,422,0.15,14
+PO0053,S06,Meridian Tech,Spain,Resistor,2025-06-10,2025-07-08,2025-07-06,569,0.14,8
+PO0054,S07,Aster Semiconductor,Japan,Power Module,2025-06-01,2025-06-25,2025-07-02,730,39.62,17
+PO0055,S03,Helix Electronics,Czechia,Resistor,2025-10-19,2025-11-04,2025-11-04,361,0.14,5
+PO0056,S06,Meridian Tech,Spain,Capacitor,2025-08-15,2025-09-05,2025-09-01,534,0.49,17
+PO0057,S03,Helix Electronics,Czechia,Power Module,2025-02-13,2025-03-01,2025-02-25,393,30.73,13
+PO0058,S04,Orion Parts,France,Power Module,2025-06-08,2025-06-22,2025-06-21,75,30.24,2
+PO0059,S02,Nova Circuits,Poland,Capacitor,2025-08-01,2025-09-05,2025-09-04,785,0.48,13
+PO0060,S04,Orion Parts,France,Connector,2025-12-02,2025-12-31,2026-01-13,931,2.59,3
+PO0061,S07,Aster Semiconductor,Japan,Connector,2025-04-01,2025-05-03,2025-04-29,525,2.08,4
+PO0062,S02,Nova Circuits,Poland,Capacitor,2025-03-10,2025-04-11,2025-04-07,622,0.46,20
+PO0063,S08,Pioneer Electronics,South Korea,Resistor,2025-09-16,2025-10-06,2025-10-02,506,0.17,13
+PO0064,S08,Pioneer Electronics,South Korea,Capacitor,2025-05-13,2025-06-13,2025-06-11,834,0.49,14
+PO0065,S04,Orion Parts,France,Sensor,2025-08-14,2025-08-23,2025-08-22,328,7.8,10
+PO0066,S02,Nova Circuits,Poland,Connector,2025-03-19,2025-04-02,2025-04-01,773,2.19,11
+PO0067,S06,Meridian Tech,Spain,Resistor,2025-08-27,2025-09-16,2025-09-30,480,0.15,12
+PO0068,S01,Atlas Components,Germany,Resistor,2025-07-14,2025-08-05,2025-08-11,355,0.16,10
+PO0069,S07,Aster Semiconductor,Japan,Resistor,2025-10-07,2025-11-08,2025-11-07,549,0.14,8
+PO0070,S01,Atlas Components,Germany,Capacitor,2025-06-22,2025-07-20,2025-07-17,791,0.4,12
+PO0071,S03,Helix Electronics,Czechia,Resistor,2025-10-01,2025-10-08,2025-10-04,627,0.16,1
+PO0072,S07,Aster Semiconductor,Japan,Connector,2025-08-25,2025-09-06,2025-09-13,385,2.19,4
+PO0073,S07,Aster Semiconductor,Japan,Sensor,2025-08-04,2025-08-19,2025-08-16,69,8.81,0
+PO0074,S06,Meridian Tech,Spain,Connector,2025-11-29,2025-12-08,2025-12-08,822,2.06,7
+PO0075,S01,Atlas Components,Germany,Resistor,2025-03-20,2025-04-03,2025-04-03,627,0.17,10
+PO0076,S05,Vertex Systems,Italy,Sensor,2025-03-27,2025-04-22,2025-04-22,846,8.99,28
+PO0077,S02,Nova Circuits,Poland,Resistor,2025-01-14,2025-01-30,2025-01-27,456,0.17,3
+PO0078,S04,Orion Parts,France,Microcontroller,2025-12-23,2026-01-23,2026-01-19,874,11.08,30
+PO0079,S01,Atlas Components,Germany,Sensor,2025-09-30,2025-10-20,2025-10-20,568,8.56,0
+PO0080,S07,Aster Semiconductor,Japan,Capacitor,2025-02-24,2025-03-16,2025-03-13,774,0.4,4
+PO0081,S05,Vertex Systems,Italy,Resistor,2025-10-03,2025-11-03,2025-10-31,895,0.16,8
+PO0082,S04,Orion Parts,France,Microcontroller,2025-05-23,2025-06-27,2025-06-24,633,12.91,8
+PO0083,S01,Atlas Components,Germany,Capacitor,2025-06-16,2025-06-28,2025-06-26,866,0.42,8
+PO0084,S05,Vertex Systems,Italy,Resistor,2025-01-06,2025-01-29,2025-01-29,297,0.16,5
+PO0085,S04,Orion Parts,France,Power Module,2025-09-01,2025-09-28,2025-09-25,861,29.93,8
+PO0086,S07,Aster Semiconductor,Japan,Power Module,2025-05-05,2025-05-21,2025-05-19,534,35.56,6
+PO0087,S06,Meridian Tech,Spain,Sensor,2025-12-26,2026-01-16,2026-01-14,286,7.27,1
+PO0088,S02,Nova Circuits,Poland,Power Module,2025-10-02,2025-11-02,2025-11-01,271,37.51,2
+PO0089,S05,Vertex Systems,Italy,Microcontroller,2025-04-10,2025-04-26,2025-04-29,359,10.68,6
+PO0090,S05,Vertex Systems,Italy,Microcontroller,2025-01-28,2025-02-21,2025-02-20,703,13.88,12
+PO0091,S01,Atlas Components,Germany,Resistor,2025-05-26,2025-06-17,2025-06-15,238,0.17,2
+PO0092,S08,Pioneer Electronics,South Korea,Microcontroller,2025-02-03,2025-02-22,2025-02-18,694,13.2,3
+PO0093,S05,Vertex Systems,Italy,Microcontroller,2025-05-08,2025-05-18,2025-05-15,670,12.86,14
+PO0094,S07,Aster Semiconductor,Japan,Capacitor,2025-08-15,2025-08-31,2025-08-28,362,0.46,0
+PO0095,S02,Nova Circuits,Poland,Connector,2025-11-17,2025-11-30,2025-11-30,210,2.21,4
+PO0096,S03,Helix Electronics,Czechia,Microcontroller,2025-07-29,2025-08-19,2025-08-16,348,10.75,3
+PO0097,S05,Vertex Systems,Italy,Power Module,2025-08-21,2025-08-30,2025-08-28,856,38.06,17
+PO0098,S04,Orion Parts,France,Capacitor,2025-02-28,2025-03-24,2025-03-23,980,0.42,4
+PO0099,S01,Atlas Components,Germany,Connector,2025-06-07,2025-07-03,2025-06-29,993,2.25,4
+PO0100,S05,Vertex Systems,Italy,Power Module,2025-07-26,2025-08-10,2025-08-07,498,30.59,0
+PO0101,S07,Aster Semiconductor,Japan,Power Module,2025-06-15,2025-07-11,2025-07-11,284,39.85,8
+PO0102,S01,Atlas Components,Germany,Power Module,2025-05-18,2025-06-12,2025-06-25,229,34.69,5
+PO0103,S05,Vertex Systems,Italy,Connector,2025-10-27,2025-11-16,2025-11-13,143,2.38,2
+PO0104,S06,Meridian Tech,Spain,Power Module,2025-02-23,2025-03-29,2025-04-05,760,34.95,17
+PO0105,S07,Aster Semiconductor,Japan,Resistor,2025-01-19,2025-02-09,2025-02-14,381,0.13,10
+PO0106,S01,Atlas Components,Germany,Power Module,2025-10-05,2025-10-26,2025-10-25,580,33.55,15
+PO0107,S08,Pioneer Electronics,South Korea,Microcontroller,2025-04-15,2025-04-30,2025-04-28,498,13.93,8
+PO0108,S01,Atlas Components,Germany,Power Module,2025-11-08,2025-12-10,2025-12-09,368,35.53,7
+PO0109,S02,Nova Circuits,Poland,Connector,2025-02-28,2025-03-21,2025-03-20,560,2.71,5
+PO0110,S05,Vertex Systems,Italy,Capacitor,2025-09-05,2025-09-27,2025-10-06,198,0.43,6
+PO0111,S03,Helix Electronics,Czechia,Microcontroller,2025-05-22,2025-06-22,2025-06-19,398,14.13,7
+PO0112,S01,Atlas Components,Germany,Sensor,2025-06-02,2025-07-05,2025-07-02,936,7.34,17
+PO0113,S06,Meridian Tech,Spain,Sensor,2025-10-10,2025-11-10,2025-11-07,379,9.11,13
+PO0114,S04,Orion Parts,France,Resistor,2025-07-16,2025-07-30,2025-07-27,94,0.14,1
+PO0115,S07,Aster Semiconductor,Japan,Capacitor,2025-12-06,2026-01-07,2026-01-06,557,0.51,2
+PO0116,S06,Meridian Tech,Spain,Microcontroller,2025-08-14,2025-08-24,2025-08-21,65,13.33,0
+PO0117,S03,Helix Electronics,Czechia,Microcontroller,2025-08-29,2025-09-30,2025-09-28,688,13.22,15
+PO0118,S06,Meridian Tech,Spain,Power Module,2025-10-01,2025-10-20,2025-10-17,943,35.43,20
+PO0119,S04,Orion Parts,France,Power Module,2025-12-17,2026-01-02,2026-01-02,494,40.02,13
+PO0120,S02,Nova Circuits,Poland,Capacitor,2025-03-27,2025-04-25,2025-04-25,97,0.43,0
+PO0121,S06,Meridian Tech,Spain,Sensor,2025-08-09,2025-08-20,2025-08-17,629,8.65,3
+PO0122,S03,Helix Electronics,Czechia,Microcontroller,2025-11-09,2025-12-13,2025-12-12,559,14.05,2
+PO0123,S08,Pioneer Electronics,South Korea,Power Module,2025-05-11,2025-06-01,2025-06-01,970,38.2,30
+PO0124,S03,Helix Electronics,Czechia,Microcontroller,2025-08-15,2025-09-02,2025-08-31,704,14.23,17
+PO0125,S08,Pioneer Electronics,South Korea,Sensor,2025-04-12,2025-05-01,2025-05-01,292,7.91,3
+PO0126,S05,Vertex Systems,Italy,Power Module,2025-06-01,2025-06-08,2025-06-05,331,29.84,10
+PO0127,S01,Atlas Components,Germany,Resistor,2025-09-12,2025-10-15,2025-10-13,844,0.16,17
+PO0128,S06,Meridian Tech,Spain,Connector,2025-11-22,2025-12-05,2025-12-04,693,2.11,15
+PO0129,S01,Atlas Components,Germany,Sensor,2025-08-14,2025-08-22,2025-08-21,142,9.21,1
+PO0130,S07,Aster Semiconductor,Japan,Connector,2025-04-13,2025-04-24,2025-04-22,593,2.4,5
+PO0131,S03,Helix Electronics,Czechia,Sensor,2025-09-04,2025-10-06,2025-10-04,873,7.25,29
+PO0132,S03,Helix Electronics,Czechia,Connector,2025-12-13,2026-01-12,2026-01-09,916,2.62,11
+PO0133,S07,Aster Semiconductor,Japan,Microcontroller,2025-05-16,2025-06-09,2025-06-15,738,13.43,6
+PO0134,S07,Aster Semiconductor,Japan,Power Module,2025-07-10,2025-07-20,2025-07-17,75,36.26,2
+PO0135,S06,Meridian Tech,Spain,Resistor,2025-04-24,2025-05-21,2025-06-04,525,0.17,5
+PO0136,S07,Aster Semiconductor,Japan,Microcontroller,2025-03-13,2025-03-21,2025-03-19,554,11.06,4
+PO0137,S03,Helix Electronics,Czechia,Capacitor,2025-08-21,2025-09-08,2025-09-04,479,0.46,12
+PO0138,S07,Aster Semiconductor,Japan,Power Module,2025-02-20,2025-03-25,2025-03-22,336,30.09,4
+PO0139,S08,Pioneer Electronics,South Korea,Capacitor,2025-05-01,2025-06-04,2025-06-02,607,0.5,13
+PO0140,S01,Atlas Components,Germany,Capacitor,2025-05-22,2025-06-04,2025-06-01,143,0.47,3
+PO0141,S01,Atlas Components,Germany,Microcontroller,2025-06-20,2025-07-04,2025-06-30,260,10.88,6
+PO0142,S04,Orion Parts,France,Resistor,2025-04-21,2025-05-24,2025-05-22,842,0.13,26
+PO0143,S01,Atlas Components,Germany,Sensor,2025-03-16,2025-03-27,2025-03-26,162,8.6,0
+PO0144,S01,Atlas Components,Germany,Sensor,2025-05-02,2025-05-27,2025-05-26,321,7.1,8
+PO0145,S02,Nova Circuits,Poland,Power Module,2025-02-02,2025-02-24,2025-02-22,575,35.98,9
+PO0146,S04,Orion Parts,France,Resistor,2025-01-23,2025-02-22,2025-02-18,358,0.15,12
+PO0147,S01,Atlas Components,Germany,Capacitor,2025-07-25,2025-08-14,2025-08-11,779,0.51,2
+PO0148,S02,Nova Circuits,Poland,Sensor,2025-11-08,2025-11-19,2025-11-24,689,8.53,13
+PO0149,S06,Meridian Tech,Spain,Capacitor,2025-11-02,2025-11-25,2025-11-21,669,0.44,18
+PO0150,S02,Nova Circuits,Poland,Power Module,2025-11-30,2026-01-04,2026-01-03,490,34.49,3
+PO0001,S02,Nova Circuits,Poland,Microcontroller,2025-05-21,2025-06-04,2025-06-04,742,13.4,14
+PO0002,S07,Aster Semiconductor,Japan,Microcontroller,2025-01-16,2025-01-25,2025-02-03,666,10.72,4
+PO0003,S07,Aster Semiconductor,Japan,Connector,2025-08-18,2025-09-12,2025-09-12,827,2.62,20
+PO0004,S06,Meridian Tech,Spain,Sensor,2025-03-21,2025-04-03,2025-04-01,154,7.2,0
+PO0005,S06,Meridian Tech,Spain,Resistor,2025-05-16,2025-06-17,2025-06-25,599,0.13,19
+PO0006,S02,Nova Circuits,Poland,Resistor,2025-05-31,2025-07-03,2025-07-01,641,0.14,1
+QA0001,S02,Nova Circuits,Poland,Microcontroller,2025-05-21,2025-06-04,2025-06-04,0,13.4,14
+QA0002,S07,Aster Semiconductor,Japan,Microcontroller,2025-01-16,2025-01-25,2025-02-03,0,10.72,4
+QA0003,S07,Aster Semiconductor,Japan,Connector,2025-08-18,2025-09-12,2025-09-12,0,2.62,20
+QA0004,S06,Meridian Tech,Spain,Sensor,2025-03-21,2025-04-03,2025-04-01,154,-1.0,0
+QA0005,S06,Meridian Tech,Spain,Resistor,2025-05-16,2025-06-17,2025-06-25,599,-1.0,19

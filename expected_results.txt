@@ -1,0 +1,13 @@
+Raw A: 161
+Raw B: 161
+Combined: 322
+Unique: 310
+Valid: 300
+Rejected: 10
+Invalid quantity: 3
+Invalid price: 3
+Defects exceed quantity: 2
+Missing supplier ID: 2
+Valid spend EUR: 1510225.19
+Valid quantity: 156798
+Supplier summary rows: 8
